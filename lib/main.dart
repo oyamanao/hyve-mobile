@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:hyve/features/onboarding/view/onboarding_page.dart';
 import 'package:hyve/core/theme/app_theme.dart';
-
 void main() {
   runApp(const MyApp());
 }
